@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="hello">hello</h1>
+    <h1>welcome</h1>
+    <div class="box">box1</div>
+    <div class="box">box2</div>
+    <div class="box">box3</div>
+
+    <script>
+        //the whole document
+        console.log(document.body)
+        let doc=document.body
+        console.log(doc)
+        
+        //elements by class name 
+        //this return an array cuz mutiple elements can have the same classname
+        let classname = doc.getElementsByClassName("box")
+        console.log(classname)
+
+        //elements by tagname return an array 
+        let tagname= doc.getElementsByTagName("h1")
+        console.log(tagname)    
+
+        //elements by id name
+        let data3 =document.getElementById("hello")
+        console.log(data3)
+        
+
+        //query selector
+        //gets first elemet with the box class
+       let data1 = document.querySelector(".box")
+       console.log(data1)
+
+       let data2 =document.querySelectorAll(".box")
+       console.log(data2)
+
+       //create elemets
+       //visible in console only not in the html page
+       let ele= document.createElement("span")
+       console.log(ele)
+
+      //adding content inside the created element 
+       let ele2=document.createElement("h2")
+       let text= document.createTextNode("this is h2")
+        ele2.appendChild(text)
+        console.log(ele2)
+    
+    
+    let ele4= document.createElement("p")
+    let para=document.createTextNode("para inside newly creared p tag ")
+    ele4.appendChild(para)
+    console.log(ele4)  
+
+    //adding elemnt from js to html page
+    let ele5=document.createElement("strong")
+    let data6= document.createTextNode("hello from js")
+    ele5.appendChild(data6)
+    console.log(ele5)
+    document.body.appendChild(ele5)
+
+    let ele7=document.createElement("h1")
+    let textdata=document.createTextNode("saeee jambhaleeee")
+    ele7.appendChild(textdata)
+    document.body.appendChild(ele7)
+    
+    let ele8=document.getElementById("hello")
+    /*console.log(ele8.innerText)  
+    let guess= ele8.innerHTML 
+    console.log(guess)
+    console.log(ele8.textContent)*/
+    ele8.innerHTML= "<h1>saee jambhale</h1>"
+    ele8.innerText="vedant jambhale"
+    console.log(ele8)
+    
+      
+
+
+    </script>
+</body>
+</html>

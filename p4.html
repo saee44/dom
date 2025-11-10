@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input class="inputhere" type="text" placeholder="enter your name">
+    <button onclick="handleclick()" >add</button>
+    <script>
+        let ele=document.querySelector(".inputhere")
+        console.log(ele)
+         let takeall=""
+         
+        ele.addEventListener("input",(event)=>{
+             console.log(event.target.value)
+                takeall=event.target.value
+        })
+        console.log(takeall)
+        function handleclick(){
+            console.log(takeall)
+            let divele=document.createElement("div")
+            let texthere= document.createTextNode(takeall)
+            divele.appendChild(texthere)
+            document.body.appendChild(divele)
+
+
+            
+        }
+         
+
+    </script>
+    
+</body>
+</html>
